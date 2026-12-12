@@ -4,6 +4,9 @@ Servicio por SMS para que los vecinos consulten puntos de agua, el estado de la 
 
 ## Documentación
 
+- [Video para vecinos](videos/Tutorial-vecinos-SMS-Ayuda-Vecinal.mp4) (1 min 42 s): cómo usar las palabras AGUA, LUZ, AYUDA y las demás.
+- [Video para organizadores](videos/Tutorial-organizadores-SMS-Ayuda-Vecinal.mp4) (2 min): comandos #, panel web y configuración.
+
 - [Guía de instalación con capturas (PDF)](manuales/Guia-instalacion-SMS-Ayuda-Vecinal.pdf): para montar el servicio paso a paso.
 - [Guía técnica (PDF)](manuales/Guia-tecnica-SMS-Ayuda-Vecinal.pdf): cómo funciona, instalación completa, configuración, panel y solución de problemas.
 - [Manual del vecino (PDF)](manuales/Manual-vecino-SMS-Ayuda-Vecinal.pdf): para imprimir y repartir.
