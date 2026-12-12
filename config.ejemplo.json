@@ -1,0 +1,9 @@
+{
+  "nombre_servicio": "SMS Ayuda Vecinal",
+  "admins": ["0981000000", "0971000000"],
+  "smsgate_usuario": "sms",
+  "smsgate_clave": "LA_CLAVE_QUE_MUESTRA_LA_APP",
+  "clave_panel": "cambia-esta-clave",
+  "max_respuestas_por_hora": 8,
+  "pausa_entre_envios_seg": 4
+}

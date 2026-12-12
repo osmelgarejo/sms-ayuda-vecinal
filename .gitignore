@@ -1,0 +1,5 @@
+config.json
+*.db
+*.db-journal
+registro.log
+__pycache__/
